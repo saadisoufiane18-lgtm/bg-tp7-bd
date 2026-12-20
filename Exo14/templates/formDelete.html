@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Suppression</title>
+</head>
+<body>
+    <h1>Suppression</h1>
+
+    <!-- formulaire envoyé avec la méthode POST (vu dans le slide 95, ch.5 HTTP) -->
+    <form action="/deletePerson" method="POST">
+        <label for="form_id">ID :</label>
+        <input type="number" name="valId" id="form_id" required>
+        <br><br>
+        <button type="submit">Supprimer</button>
+    </form>
+</body>
+</html>

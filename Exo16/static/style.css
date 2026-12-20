@@ -1,0 +1,140 @@
+/* mise en forme reprise du TP4 (partie 2) */
+body {
+    font-family: Calibri, Arial, sans-serif;
+}
+
+#table_container {
+    width: 700px;
+    margin: 30px auto;
+}
+
+/* barre vide au-dessus du tableau */
+#form_container {
+    height: 40px;
+    margin-bottom: 10px;
+    border: 1px solid #cccccc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #dddddd;
+    padding: 8px 12px;
+}
+
+th {
+    background-color: #007bb8;
+    color: white;
+}
+
+.col_number {
+    width: 80px;
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    width: 80px;
+    text-align: center;
+}
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding: 8px 12px;
+    background-color: #e4e4e4;
+    font-weight: bold;
+}
+
+#container_summary p {
+    margin: 0;
+}
+
+/* boutons alignés à droite */
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-add,
+.btn-del,
+.btn-edit,
+.btn-consol,
+.btn-cancel {
+    display: inline-block;
+    padding: 6px 16px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-add {
+    background-color: green;
+}
+
+.btn-del {
+    background-color: #d9302c;
+}
+
+.btn-consol {
+    background-color: darkgoldenrod;
+}
+
+.btn-edit {
+    background-color: black;
+}
+
+.btn-cancel {
+    background-color: #007bb8;
+}
+
+/* formulaires d'ajout et de suppression */
+.form_box {
+    width: 320px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+.form_group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.form_label {
+    font-weight: bold;
+}
+
+.form_field {
+    width: 200px;
+    padding: 4px;
+}
+
+.form_buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+#json {
+    padding: 15px;
+    border: 1px solid #cccccc;
+    background-color: #f5f5f5;
+}

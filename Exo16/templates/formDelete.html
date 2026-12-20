@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="table_container">
+        <!-- formulaire de suppression avec la méthode POST (vu dans le slide 95, ch.5 HTTP) -->
+        <form action="/deletePerson" method="post" class="form_box">
+            <div class="form_group">
+                <label class="form_label" for="form_id">ID:</label>
+                <input type="number" name="id" id="form_id" class="form_field" min="1" required>
+            </div>
+            <div class="form_buttons">
+                <button type="submit" class="btn-del">Supprimer</button>
+                <a href="/" class="btn-cancel">Annuler</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

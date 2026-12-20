@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="table_container">
+        <pre id="json">{{ data | tojson(indent=4) }}</pre>
+
+        <div id="container_btn">
+            <a href="/" class="btn-cancel">Retour</a>
+        </div>
+
+        <!-- le même JSON affiché dans la console du navigateur (vu dans le slide 33, ch.4 JavaScript) -->
+        <script>
+            console.log({{ data | tojson }});
+        </script>
+    </div>
+</body>
+</html>

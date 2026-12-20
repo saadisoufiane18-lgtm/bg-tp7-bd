@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Persons</title>
+</head>
+<body>
+    <h1>Result:</h1>
+    <table border=1>
+        <!-- boucle for de Jinja2 : une ligne HTML par ligne de la table (vu dans le slide 104, ch.7 Base de données) -->
+        {% for row in data %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

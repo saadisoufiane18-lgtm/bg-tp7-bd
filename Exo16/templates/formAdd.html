@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="table_container">
+        <!-- formulaire envoyé au serveur avec la méthode POST (vu dans le slide 95, ch.5 HTTP) -->
+        <form action="/addPerson" method="post" class="form_box">
+            <div class="form_group">
+                <label class="form_label" for="form_nom">Nom:</label>
+                <!-- l'attribut name est lu par request.form (vu dans le slide 132, ch.6 Flask) -->
+                <input type="text" name="nom" id="form_nom" class="form_field" required>
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_prenom">Prénom:</label>
+                <input type="text" name="prenom" id="form_prenom" class="form_field" required>
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_points">Points:</label>
+                <input type="number" name="points" id="form_points" class="form_field" step="any" required>
+            </div>
+            <div class="form_buttons">
+                <button type="submit" class="btn-add">Ajouter</button>
+                <a href="/" class="btn-cancel">Annuler</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

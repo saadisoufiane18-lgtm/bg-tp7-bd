@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="table_container">
+        <div id="form_container"></div>
+
+        <table id="table">
+            <tr class="row">
+                <th class="col_number">N°</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prénom</th>
+                <th class="col_number">Points</th>
+                <th class="col_chkbox">Select</th>
+            </tr>
+            <!-- boucle for de Jinja2 sur les lignes de la table person (vu dans le slide 104, ch.7 Base de données) -->
+            {% for row in data %}
+            <tr class="row">
+                <!-- la colonne N° affiche l'id de la base -->
+                <td class="col_number">{{ row[0] }}</td>
+                <td class="col_text">{{ row[1] }}</td>
+                <td class="col_text">{{ row[2] }}</td>
+                <td class="col_number">{{ row[3] }}</td>
+                <td class="col_chkbox"><input type="checkbox"></td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <div id="container_summary">
+            <!-- affichage de variables Jinja2 entre doubles accolades (vu dans le slide 128, ch.6 Flask) -->
+            <p id="p1">{{ lignes }} ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Total point(s)= {{ points }}</p>
+        </div>
+
+        <!-- boutons dans des formulaires : méthode GET (vu dans le slide 122, ch.6 Flask) -->
+        <div id="container_btn">
+            <form action="/dataJson" method="get">
+                <button class="btn-consol">Console Tableau</button>
+            </form>
+            <form action="/formDelete" method="get">
+                <button class="btn-del">Supprimer</button>
+            </form>
+            <form action="/formUpdate" method="get">
+                <button class="btn-edit">Modifier</button>
+            </form>
+            <form action="/formAdd" method="get">
+                <button class="btn-add">Ajouter</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
